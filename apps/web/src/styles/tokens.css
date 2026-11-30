@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'Lao Somvang';
+  src: local('Lao Somvang'), local('LaoSomvang'), url('/fonts/LaoSomvang.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root {
+  --bg-main: #111315;
+  --bg-sidebar: #181b1f;
+  --bg-surface: #1e2228;
+  --bg-hover: #252b33;
+  --accent: #10b981;
+  --accent-hover: #059669;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+  --text-main: #f3f4f6;
+  --text-muted: #8b949e;
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.15);
+  --warning: #f59e0b;
+  --app-font: 'Inter', 'Lao Somvang', 'Noto Sans Lao', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--app-font);
+  background: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+.hidden { display: none !important; }

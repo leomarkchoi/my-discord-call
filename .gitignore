@@ -1,3 +1,6 @@
 my-discord-call/node_modules/
 my-discord-call/src-tauri/target/
 web_backup/
+
+apps/web/node_modules/
+apps/web/dist/
